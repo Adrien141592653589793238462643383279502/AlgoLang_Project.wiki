@@ -90,7 +90,7 @@ We welcome contributions from the community! Whether it's improving the algorith
 
 ## License
 
-This project is subject to a customized license. You can view the full license details in the [LICENSE](https://github.com/Adrien141592653589793238462643383279502/AlgoLang_Project/blob/main/LICENSE) file in the repository.> 
+This project is subject to a customized license. You can view the full license details in the [LICENSE](https://github.com/Adrien141592653589793238462643383279502/AlgoLang_Project/blob/main/LICENSE) file in the repository.
 
 ---
 
