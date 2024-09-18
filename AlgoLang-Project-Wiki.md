@@ -25,7 +25,7 @@ These lists are composed of frequently used words in the **French language** and
 
 ## Project Status
 
-### Version: **v1.1.3**
+### Version: **v1.1.5**
 
 **AlgoLang** is currently under development. So far, the lists of adjectives, nouns, and verbs, along with some lines of code, have been established. Further enhancements are planned, and we welcome any feedback or suggestions for improvement!
 
