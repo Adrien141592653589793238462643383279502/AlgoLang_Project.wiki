@@ -102,6 +102,7 @@ For any questions, suggestions, or feedback, feel free to contact us:
 ## Previous releases
 
 **v1.1.3-beta**
+
 The program was based on a set of three predefined lists:
 - Adjectives**: 174 items
 - Nouns**: 623 items
