@@ -82,7 +82,7 @@ We welcome contributions from the community! Whether it's improving the algorith
 
 [@Sacha14159](https://github.com/Sacha14159)
 
-[@tantrax13](https://github.com/tantrax13)
+With the help of [@tantrax13](https://github.com/tantrax13)
 
 ---
 
