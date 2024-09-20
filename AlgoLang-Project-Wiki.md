@@ -47,7 +47,7 @@ The program’s primary function is to take each word from this list and generat
 
 3. **Run the Generator:** Make sure you have Python installed. You can run the language generator using:
    ```bash
-   LangMake.py
+   LangMake_GUI.py
 
 4. **Explore the Words List:** Inside the Project folder, you can find the list of words used by the generator.
 
