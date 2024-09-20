@@ -113,6 +113,6 @@ The program was based on a set of three predefined lists:
 
 These lists was composed of frequently used words in the **French language** and could be accessed from the "Project" directory.
 
-**v1.2.2**
+**v1.2.0**
 
 The LangMake GUI has been added in this version with some customization options.
