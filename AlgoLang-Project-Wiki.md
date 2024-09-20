@@ -28,6 +28,11 @@ The program’s primary function is to take each word from this list and generat
 
 - New parameters added and GUI redesigned.
 
+### Some images
+
+<img src="https://github.com/Adrien141592653589793238462643383279502/AlgoLang_Project/blob/main/Images/v1.2.2_GUI.png" alt="GUI" width="600"/>
+<img src="https://github.com/Adrien141592653589793238462643383279502/AlgoLang_Project/blob/main/Images/v1.2.2_success.png" alt="success" width="600"/>
+
 ---
 
 ## Getting Started
