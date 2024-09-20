@@ -7,6 +7,7 @@
 - [Authors](#authors)
 - [License](#license)
 - [Contact](#contact)
+- [Previous releases](#Previous releases)
 
 ---
 
