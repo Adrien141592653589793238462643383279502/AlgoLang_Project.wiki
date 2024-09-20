@@ -30,8 +30,8 @@ The program’s primary function is to take each word from this list and generat
 
 ### Some images
 
-<img src="https://github.com/Adrien141592653589793238462643383279502/AlgoLang_Project/blob/main/Images/v1.2.2_GUI.png" alt="GUI" width="500"/>
-<img src="https://github.com/Adrien141592653589793238462643383279502/AlgoLang_Project/blob/main/Images/v1.2.2_success.png" alt="success" width="500"/>
+<img src="https://github.com/Adrien141592653589793238462643383279502/AlgoLang_Project/blob/main/Images/v1.2.2_GUI.png" alt="GUI" width="400"/>
+<img src="https://github.com/Adrien141592653589793238462643383279502/AlgoLang_Project/blob/main/Images/v1.2.2_success.png" alt="success" width="400"/>
 
 ---
 
