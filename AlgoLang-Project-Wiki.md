@@ -8,6 +8,7 @@
 - [License](#license)
 - [Contact](#contact)
 - [Previous releases](#previous-releases)
+- [Crash tests](#crash-tests)
 
 ---
 
@@ -121,3 +122,8 @@ These lists was composed of frequently used words in the **French language** and
 **v1.2.0**
 
 The LangMake GUI has been added in this version with some customization options.
+
+## Crash tests
+
+The program passed the crash test with 1 as the minimum number of characters and 100,000 as the maximum in 1 min and 31s.
+_(Crash test performed in version 1.2.7.)_
