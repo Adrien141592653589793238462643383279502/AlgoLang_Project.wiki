@@ -23,7 +23,7 @@ The program’s primary function is to take each word from this list and generat
 
 ## Project Status
 
-### Version: **v1.2.2**
+### Version: **v1.3.10**
 
 **AlgoLang** is currently under development. So far, the word list, as well as a few lines of code for the generator and a little more for the LangMake GUI, have been established. Further improvements are planned, and we welcome any feedback or suggestions for improvement!
 
