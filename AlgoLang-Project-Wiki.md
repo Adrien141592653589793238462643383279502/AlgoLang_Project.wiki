@@ -119,9 +119,9 @@ For any questions, suggestions, or feedback, feel free to contact us:
 **v1.1.3-beta**
 
 The program was based on a set of three predefined lists:
-- Adjectives**: 174 items
-- Nouns**: 623 items
-- Verbs**: 421 items
+- **Adjectives**: 174 items
+- **Nouns**: 623 items
+- **Verbs**: 421 items
 
 These lists was composed of frequently used words in the **French language** and could be accessed from the "Project" directory.
 
