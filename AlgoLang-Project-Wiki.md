@@ -23,14 +23,12 @@ The program’s primary function is to take each word from this list and generat
 
 ## Project Status
 
-### Version: **v1.3.10**
+### Version: **v1.3.11**
 
 **AlgoLang** is currently under development. So far, the word list, as well as a few lines of code for the generator and a little more for the LangMake GUI, have been established. Further improvements are planned, and we welcome any feedback or suggestions for improvement!
 
--Error messages added
-     - char_max cannot be less than char_min
-     - ensure all values are positive integers
-- Revised mix function
+- Error messages improved
+- Set demix function
 
 
 ### Some images
@@ -146,6 +144,12 @@ New parameters added and GUI redesigned.
 - No file found as 'list_words.txt'
 - Function mix
 
+**v1.3.10**
+
+-Error messages added
+     - char_max cannot be less than char_min
+     - ensure all values are positive integers
+- Revised mix function
 
 ## Crash tests
 
